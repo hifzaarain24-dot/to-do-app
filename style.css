@@ -1,0 +1,13 @@
+*{
+    text-transform: capitalize;
+}
+li {
+    margin-top: 0.50rem;
+    list-style-type: circle;
+    
+}
+li button{
+    padding: 0px 10px;
+    margin-left: 30px;
+
+}
